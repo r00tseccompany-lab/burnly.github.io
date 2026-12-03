@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy – Burnly</title>
+  <meta name="description" content="How the Burnly app handles your data: everything is stored on your device and there is no account.">
+  <meta name="theme-color" content="#0b0c0e">
+  <link rel="canonical" href="https://r00tseccompany-lab.github.io/burnly/privacy/">
+  <meta property="og:url" content="https://r00tseccompany-lab.github.io/burnly/privacy/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Burnly">
+  <meta property="og:title" content="Burnly privacy policy">
+  <meta property="og:description" content="Your data is stored on your device. No account needed.">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/nunito-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a href="#policy" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 btn btn-primary">Skip to content</a>
+
+  <header>
+    <nav class="mx-auto max-w-6xl flex items-center justify-between gap-4 px-5 sm:px-8 h-16" aria-label="Main">
+      <a href="../" class="flex items-center gap-2.5 font-black text-xl tracking-tight" aria-label="Burnly home">
+        <img src="../assets/img/flame-96.webp" alt="" width="21" height="32" class="h-8 w-auto">
+        <span>burnly</span>
+      </a>
+      <a href="../" class="font-bold text-muted hover:text-ink">Back to the app page</a>
+    </nav>
+  </header>
+
+  <main id="policy">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8 pt-10 pb-14 sm:pt-16 sm:pb-20">
+      <h1 class="display max-w-3xl">Privacy policy</h1>
+      <p class="lede mt-5 max-w-2xl">This policy explains what data the Burnly app for Android handles, where it is kept and what leaves your phone.</p>
+      <p class="mt-4 text-muted font-bold">Effective date: 4 December 2026</p>
+    </div>
+
+    <article class="sheet on-sheet pt-4 pb-24">
+      <span class="sheet-handle" aria-hidden="true"></span>
+      <div class="mx-auto max-w-6xl px-5 sm:px-8 pt-12 sm:pt-16">
+        <div class="policy">
+
+          <section aria-labelledby="summary" class="rounded-[var(--radius-card)] bg-white p-6 sm:p-8 shadow-[0_1px_0_#e2e2dd]">
+            <h2 id="summary" class="!mt-0">In short</h2>
+            <ul>
+              <li>Everything you enter in Burnly is stored only on your device.</li>
+              <li>There is no account, no sign-in and no Burnly server. We, the developer, cannot see your data.</li>
+              <li>The app contains no analytics or tracking tools.</li>
+              <li>The only automatic internet request fetches an exchange rate, and it sends just two currency codes.</li>
+              <li>Backups and CSV exports are created only when you ask for them, and you decide where they go.</li>
+            </ul>
+          </section>
+
+          <h2 id="who">Who is responsible</h2>
+          <p>Burnly is developed and published by
+            R00tSec_Company (“we”, “us”). For any question about this policy or your data, write to
+            <a href="mailto:2.R00tSec.Company@gmail.com">2.R00tSec.Company@gmail.com</a>.
+          </p>
+
+          <h2 id="data">Data the app stores on your device</h2>
+          <p>Burnly keeps the information you type in a local database (SQLite) and in the app’s private settings storage on your phone:</p>
+          <table>
+            <thead>
+              <tr><th scope="col">What</th><th scope="col">Details</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Vehicles</td><td>Name you give the vehicle, fuel type, tank capacity (optional), initial odometer reading.</td></tr>
+              <tr><td>Fill-ups</td><td>Date, odometer reading, litres, price, total, fuel type, full or partial tank, tank level (optional), the currency paid in and the original amount (if different from your main currency), station name and note (optional).</td></tr>
+              <tr><td>Other costs</td><td>Date, type of cost (for example service, insurance or parking), amount, the currency paid in and the original amount (if different from your main currency), odometer reading and note (optional).</td></tr>
+              <tr><td>Reminders</td><td>Title, due date and/or odometer reading, repeat interval, how many days before to notify, done status.</td></tr>
+              <tr><td>Settings</td><td>Language, units, main currency, the selected vehicle, whether the welcome guide was shown, and recently fetched exchange rates.</td></tr>
+            </tbody>
+          </table>
+          <p>This data is not sent to us or to any third party. We do not run a server for the app, so we have no copy of it and cannot access it.</p>
+          <p>Burnly does not ask for or collect your name, e-mail address, phone number, contacts, location, photos or any device identifiers.</p>
+
+          <h2 id="internet">What goes over the internet</h2>
+          <p>When you record a fill-up or a cost paid in a currency other than your main one, the app requests the current exchange rate from a free public service. The request contains only the two currency codes, for example <code>EUR</code> and <code>PLN</code>. Services are tried in this order until one answers:</p>
+          <ul>
+            <li>Frankfurter (<code>api.frankfurter.dev</code>), which publishes European Central Bank reference rates;</li>
+            <li>fawazahmed0 currency-api, served through the jsDelivr CDN (<code>cdn.jsdelivr.net</code>);</li>
+            <li>ExchangeRate-API open access (<code>open.er-api.com</code>).</li>
+          </ul>
+          <p>As with any internet request, these services receive your device’s IP address and basic technical information about the connection. They are independent of us and handle that information under their own policies. Fetched rates are saved on your device and reused for up to six hours; if no service can be reached, the last saved rate is offered. You can always type the rate yourself instead.</p>
+          <p>All connections use encrypted HTTPS; the app does not allow unencrypted traffic.</p>
+
+          <h2 id="permissions">Android permissions</h2>
+          <table>
+            <thead>
+              <tr><th scope="col">Permission</th><th scope="col">Why the app needs it</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Notifications</td><td>To show the reminders you set up (for example an upcoming inspection). On Android 13 and later, Android asks for your consent first; you can turn notifications off at any time.</td></tr>
+              <tr><td>Alarms and reminders (exact alarms)</td><td>To deliver a reminder notification on the day you chose.</td></tr>
+              <tr><td>Run at startup</td><td>To schedule your reminders again after the phone restarts or the app is updated.</td></tr>
+              <tr><td>Vibration</td><td>To let reminder notifications vibrate.</td></tr>
+              <tr><td>Internet and network state</td><td>To fetch exchange rates as described above.</td></tr>
+            </tbody>
+          </table>
+          <p>Reminder notifications are set to hide their content on the lock screen.</p>
+
+          <h2 id="exports">Backups and exports</h2>
+          <p>In Settings you can create a backup of the whole database (a <code>.sqlite</code> file) or export the fill-ups of a vehicle to a CSV file. These files are created only when you tap the button, and are handed to Android’s share menu, where you choose the destination, for example your own cloud storage or e-mail. The backup file is not encrypted, so keep it somewhere private. Once shared, the file is handled by the app or service you chose. Temporary copies are removed from the app’s cache the next time the app starts.</p>
+          <p>Separately, if you have turned on Android’s device backup, Android may include Burnly’s data in the backup stored in your Google account. That backup is managed by Google and your phone’s settings, not by us.</p>
+
+          <h2 id="analytics">Analytics and sale of data</h2>
+          <p>Burnly contains no analytics, crash-reporting or tracking tools. We do not sell, rent or share your data, and we do not use it for profiling.</p>
+
+          <h2 id="retention">Keeping and deleting your data</h2>
+          <p>Your data stays on your device until you delete it. You can delete single entries in the app, or delete a vehicle together with all of its fill-ups, costs and reminders. Uninstalling the app, or using <em>Clear storage</em> for Burnly in Android settings, removes all of its data from the device. Backup or export files you shared are not affected; delete them where you saved them.</p>
+
+          <h2 id="rights">Your rights</h2>
+          <p>Because your data is stored only on your device, you have full control over it: you can view, correct, export and delete it in the app at any time. We do not hold any of your personal data, so we cannot look it up, correct it or delete it for you. If you have a question or a request under data protection law, such as the GDPR, contact us at the address above.</p>
+
+          <h2 id="children">Children</h2>
+          <p>Burnly is a tool for drivers and is not directed at children. The app does not knowingly collect personal data from anyone.</p>
+
+          <h2 id="security">Security</h2>
+          <p>Your data is protected by Android’s app sandbox: other apps cannot read Burnly’s storage. Anyone with access to your unlocked phone can open the app, so use a screen lock.</p>
+
+          <h2 id="changes">Changes to this policy</h2>
+          <p>If the app starts handling data differently, we will update this page and its effective date before the change is released. Please check this page from time to time.</p>
+
+          <h2 id="contact">Contact</h2>
+          <p>R00tSec_Company<br>
+            E-mail: <a href="mailto:2.R00tSec.Company@gmail.com">2.R00tSec.Company@gmail.com</a></p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="border-t border-panel">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8 py-10 flex flex-col md:flex-row md:items-center justify-between gap-6 text-muted text-[0.95rem]">
+      <span>© 2026 R00tSec_Company</span>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2 font-bold">
+        <li><a class="hover:text-ink" href="../">Burnly</a></li>
+        <li><a class="hover:text-ink" href="../#faq">FAQ</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "_readme": "Real reviews only. Copy them from Google Play Console (Ratings and reviews) with the author's display name as shown on Google Play. Leave 'reviews' empty to show the 'no reviews yet' state. 'summary' is optional: fill it only with the figures Google Play shows for the app.",
+  "summary": null,
+  "reviews": []
+}

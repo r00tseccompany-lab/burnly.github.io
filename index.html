@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Burnly – fuel log and car cost tracker for Android</title>
+  <meta name="description" content="Burnly logs fill-ups and car expenses, works out your real fuel consumption and cost per kilometre, and keeps everything on your phone. No account needed.">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://r00tseccompany-lab.github.io/burnly/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Burnly">
+  <meta property="og:title" content="Burnly – fuel log and car cost tracker">
+  <meta property="og:description" content="Log fill-ups and car expenses, see your real consumption and cost per kilometre. Your data stays on your phone.">
+  <meta property="og:url" content="https://r00tseccompany-lab.github.io/burnly/">
+  <meta property="og:image" content="https://r00tseccompany-lab.github.io/burnly/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Burnly app icon next to its Fill-ups screen">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/nunito-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Burnly",
+    "operatingSystem": "Android",
+    "applicationCategory": "UtilitiesApplication",
+    "description": "Fuel log and car cost tracker. Log fill-ups and expenses, see fuel consumption and cost per kilometre. Data is stored on the device.",
+    "inLanguage": ["en", "pl"]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 btn btn-primary">Skip to content</a>
+
+  <header class="sticky top-0 z-40 bg-asphalt/85 backdrop-blur-md">
+    <nav class="mx-auto max-w-6xl flex items-center justify-between gap-4 px-5 sm:px-8 h-16" aria-label="Main">
+      <a href="./" class="flex items-center gap-2.5 font-black text-xl tracking-tight" aria-label="Burnly home">
+        <img src="assets/img/flame-96.webp" alt="" width="21" height="32" class="h-8 w-auto">
+        <span>burnly</span>
+      </a>
+      <ul class="hidden md:flex items-center gap-7 font-bold text-muted">
+        <li><a class="hover:text-ink transition-colors" href="#features">Features</a></li>
+        <li><a class="hover:text-ink transition-colors" href="#privacy">Privacy</a></li>
+        <li><a class="hover:text-ink transition-colors" href="#reviews">Reviews</a></li>
+        <li><a class="hover:text-ink transition-colors" href="#faq">FAQ</a></li>
+      </ul>
+      <a data-play class="btn btn-ghost min-h-10 px-4 text-sm" aria-disabled="true">
+        <span data-play-label data-published="Get the app" data-unpublished="Coming soon">Coming soon</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="mx-auto max-w-6xl px-5 sm:px-8 pt-10 sm:pt-16 pb-20 sm:pb-28 grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16 items-center" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title" class="display">Know what your car really costs.</h1>
+        <p class="lede mt-6 max-w-[34rem]">
+          Burnly is a fuel and car-cost logbook for Android. Log fill-ups and expenses,
+          and it works out your real consumption, monthly spending and cost per kilometre.
+          Everything stays on your phone.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a data-play class="btn btn-primary text-lg min-h-14 px-7" aria-disabled="true">
+            <span data-play-label data-published="Get it on Google Play" data-unpublished="Coming soon to Google Play">Coming soon to Google Play</span>
+          </a>
+          <a href="#features" class="btn btn-ghost min-h-14">See the app</a>
+        </div>
+        <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-muted font-bold text-[0.95rem]" aria-label="At a glance">
+          <li class="flex items-center gap-2"><svg class="icon text-mint" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg>For Android</li>
+          <li class="flex items-center gap-2"><svg class="icon text-mint" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg>No account</li>
+          <li class="flex items-center gap-2"><svg class="icon text-mint" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg>English and Polish</li>
+        </ul>
+      </div>
+
+      <figure class="pump w-full max-w-[30rem] lg:justify-self-end" data-pump>
+        <p class="sr-only">Example fill-up: 63.48 euros for 37.12 litres at 1.71 euros per litre. Burnly shows a consumption of 6.4 litres per 100 kilometres on this leg.</p>
+        <div aria-hidden="true">
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <span class="inline-flex items-center gap-2 rounded-full bg-panel-2 px-3.5 py-1.5 text-sm font-extrabold">
+              <svg class="icon text-amber" aria-hidden="true"><use href="assets/img/icons.svg#fuel"/></svg>Gasoline 95
+            </span>
+            <span class="text-muted text-sm font-bold num">94,370 km</span>
+          </div>
+          <div class="space-y-2.5">
+            <div class="pump-row">
+              <span class="text-muted font-bold">Total</span>
+              <div class="pump-well">
+                <span class="pump-value text-amber text-[2.6rem] sm:text-[3.4rem]" data-roll>63.48</span>
+                <span class="pump-unit">€</span>
+              </div>
+            </div>
+            <div class="pump-row">
+              <span class="text-muted font-bold">Litres</span>
+              <div class="pump-well">
+                <span class="pump-value text-[1.9rem] sm:text-[2.3rem]" data-roll>37.12</span>
+                <span class="pump-unit">l</span>
+              </div>
+            </div>
+            <div class="pump-row">
+              <span class="text-muted font-bold">Per litre</span>
+              <div class="pump-well">
+                <span class="pump-value text-[1.9rem] sm:text-[2.3rem]" data-roll>1.71</span>
+                <span class="pump-unit">€/l</span>
+              </div>
+            </div>
+          </div>
+          <div class="pump-result mt-6 flex items-end justify-between gap-4 border-t border-panel-2 pt-5">
+            <span class="text-muted font-bold leading-snug">Consumption<br>on this leg</span>
+            <span class="num font-black text-mint text-3xl sm:text-4xl tracking-tight">6.4 <span class="text-lg font-extrabold">l/100&nbsp;km</span></span>
+          </div>
+        </div>
+        <figcaption class="mt-5 text-sm text-muted">A fill-up as Burnly records it (sample data).</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ Four tabs ============ -->
+    <section id="features" class="mx-auto max-w-6xl px-5 sm:px-8 pb-24 sm:pb-32" aria-labelledby="features-title">
+      <div class="max-w-2xl">
+        <h2 id="features-title" class="title">Four tabs, one car.</h2>
+        <p class="lede mt-4">The whole app sits behind the same four buttons you see at the bottom of the screen. Pick one.</p>
+      </div>
+
+      <div class="tabbar mt-10 max-w-xl" role="tablist" aria-label="App screens">
+        <button class="tab" role="tab" id="tab-fillups" aria-controls="panel-fillups" aria-selected="true">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#fuel"/></svg>Fill-ups
+        </button>
+        <button class="tab" role="tab" id="tab-stats" aria-controls="panel-stats" aria-selected="false" tabindex="-1">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#stats"/></svg>Stats
+        </button>
+        <button class="tab" role="tab" id="tab-costs" aria-controls="panel-costs" aria-selected="false" tabindex="-1">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#costs"/></svg>Costs
+        </button>
+        <button class="tab" role="tab" id="tab-trip" aria-controls="panel-trip" aria-selected="false" tabindex="-1">
+          <svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#trip"/></svg>Trip
+        </button>
+      </div>
+
+      <div class="mt-10 space-y-20 js:space-y-0">
+        <!-- Fill-ups -->
+        <div class="shot grid gap-10 md:grid-cols-[auto_1fr] md:gap-16 items-center" role="tabpanel" id="panel-fillups" aria-labelledby="tab-fillups" tabindex="0">
+          <div class="phone mx-auto md:mx-0" style="--w: 300px">
+            <div class="phone-screen">
+              <img src="assets/img/screens/fillups-360.webp" srcset="assets/img/screens/fillups-360.webp 360w, assets/img/screens/fillups-720.webp 720w" sizes="(min-width: 768px) 300px, 80vw" width="360" height="800" alt="Fill-ups tab: 63.48 euros spent this month, average consumption 6.5 l/100 km, and a list of fill-ups grouped by month with the consumption of each leg." fetchpriority="high">
+            </div>
+          </div>
+          <div class="max-w-xl">
+            <h3 class="text-3xl font-black tracking-tight">Log a fill-up in a few taps</h3>
+            <p class="mt-4 text-muted text-lg">Enter the litres and either the price per litre or the total, and Burnly fills in the other. Add the odometer reading and whether you filled the tank, and the consumption of that leg appears next to the entry.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Consumption from full and partial fill-ups, in l/100&nbsp;km or mpg</span></li>
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Spending for the current month at the top, totals for every month in the list</span></li>
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Gasoline 95 and 98, diesel, LPG, electric or other, plus an optional station and note</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="shot grid gap-10 md:grid-cols-[auto_1fr] md:gap-16 items-center" role="tabpanel" id="panel-stats" aria-labelledby="tab-stats" tabindex="0">
+          <div class="phone mx-auto md:mx-0" style="--w: 300px">
+            <div class="phone-screen">
+              <img src="assets/img/screens/stats-360.webp" srcset="assets/img/screens/stats-360.webp 360w, assets/img/screens/stats-720.webp 720w" sizes="(min-width: 768px) 300px, 80vw" width="360" height="800" loading="lazy" decoding="async" alt="Stats tab: average consumption 6.5 l/100 km, tiles for fuel spending, distance, fuel, average price, cost per kilometre and number of fill-ups, and a consumption chart.">
+            </div>
+          </div>
+          <div class="max-w-xl">
+            <h3 class="text-3xl font-black tracking-tight">See how the numbers move</h3>
+            <p class="mt-4 text-muted text-lg">Average consumption, fuel spending, distance, litres used, average price and fuel cost per kilometre, for the last 30 days, 6 months, a year or all time. Each period is compared with the one before it.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Charts for consumption, monthly costs and price per litre</span></li>
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Switch the period and every number and chart follows</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Costs -->
+        <div class="shot grid gap-10 md:grid-cols-[auto_1fr] md:gap-16 items-center" role="tabpanel" id="panel-costs" aria-labelledby="tab-costs" tabindex="0">
+          <div class="phone mx-auto md:mx-0" style="--w: 300px">
+            <div class="phone-screen">
+              <img src="assets/img/screens/costs-360.webp" srcset="assets/img/screens/costs-360.webp 360w, assets/img/screens/costs-720.webp 720w" sizes="(min-width: 768px) 300px, 80vw" width="360" height="800" loading="lazy" decoding="async" alt="Costs tab: 2,087.72 euros spent in total, split into fuel, service and repairs, insurance and fees, and other, followed by a list of expenses such as car wash, parking and repair.">
+            </div>
+          </div>
+          <div class="max-w-xl">
+            <h3 class="text-3xl font-black tracking-tight">Every other expense, in one list</h3>
+            <p class="mt-4 text-muted text-lg">Service, repairs, insurance, taxes and fees, parking, tolls and the car wash. The bar at the top shows how fuel compares with everything else you spend on the car.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Expenses grouped by month, with an optional odometer reading and note</span></li>
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Paid in another currency? Enter it as paid and Burnly converts it</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Trip -->
+        <div class="shot grid gap-10 md:grid-cols-[auto_1fr] md:gap-16 items-center" role="tabpanel" id="panel-trip" aria-labelledby="tab-trip" tabindex="0">
+          <div class="phone mx-auto md:mx-0" style="--w: 300px">
+            <div class="phone-screen">
+              <img src="assets/img/screens/trip-360.webp" srcset="assets/img/screens/trip-360.webp 360w, assets/img/screens/trip-720.webp 720w" sizes="(min-width: 768px) 300px, 80vw" width="360" height="800" loading="lazy" decoding="async" alt="Trip tab: a 340 km trip at 1.72 euros per litre and 6.5 l/100 km costs 38.01 euros and needs 22.10 litres, split equally between three people at 12.67 euros each.">
+            </div>
+          </div>
+          <div class="max-w-xl">
+            <h3 class="text-3xl font-black tracking-tight">Price a trip before you leave</h3>
+            <p class="mt-4 text-muted text-lg">Enter the distance, the fuel price and your consumption to get the cost of the trip and how much fuel it takes.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Split the cost between passengers, equally or by your own percentages</span></li>
+              <li class="flex gap-3"><svg class="icon text-amber mt-1" aria-hidden="true"><use href="assets/img/icons.svg#check"/></svg><span>Enter the fuel price in your main currency or another one</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="mt-10 text-sm text-muted">Screens from the app, filled with sample data.</p>
+    </section>
+
+    <!-- ============ Beyond the tabs (light sheet) ============ -->
+    <section class="sheet on-sheet pt-4 pb-24 sm:pb-32" aria-labelledby="more-title">
+      <span class="sheet-handle" aria-hidden="true"></span>
+      <div class="mx-auto max-w-6xl px-5 sm:px-8 pt-14 sm:pt-20 grid gap-14 lg:grid-cols-[1fr_auto] lg:gap-20 items-start">
+        <div>
+          <h2 id="more-title" class="title max-w-xl">The rest lives one tap away.</h2>
+          <dl class="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2">
+            <div>
+              <dt class="flex items-center gap-3 text-xl font-black"><svg class="icon text-[#b07a00]" aria-hidden="true"><use href="assets/img/icons.svg#bell"/></svg>Reminders</dt>
+              <dd class="mt-2 text-on-sheet-muted">Inspection, insurance, oil change: set a date, an odometer reading or both. Burnly notifies you on the day or up to 30 days before, and can repeat every few months or kilometres.</dd>
+            </div>
+            <div>
+              <dt class="flex items-center gap-3 text-xl font-black"><svg class="icon text-[#b07a00]" aria-hidden="true"><use href="assets/img/icons.svg#car"/></svg>More than one car</dt>
+              <dd class="mt-2 text-on-sheet-muted">Each vehicle keeps its own fill-ups, costs and reminders. Switch between them from the top of the screen.</dd>
+            </div>
+            <div>
+              <dt class="flex items-center gap-3 text-xl font-black"><svg class="icon text-[#b07a00]" aria-hidden="true"><use href="assets/img/icons.svg#drop"/></svg>Tank level</dt>
+              <dd class="mt-2 text-on-sheet-muted">Add the tank capacity to see roughly how much fuel is left after each fill-up, and to get more accurate consumption from partial ones.</dd>
+            </div>
+            <div>
+              <dt class="flex items-center gap-3 text-xl font-black"><svg class="icon text-[#b07a00]" aria-hidden="true"><use href="assets/img/icons.svg#ruler"/></svg>Your units</dt>
+              <dd class="mt-2 text-on-sheet-muted">Metric (km, litres, l/100&nbsp;km) or imperial (miles, US gallons, mpg). Switch at any time; your entries are converted for display.</dd>
+            </div>
+            <div>
+              <dt class="flex items-center gap-3 text-xl font-black"><svg class="icon text-[#b07a00]" aria-hidden="true"><use href="assets/img/icons.svg#currency"/></svg>Your currency</dt>
+              <dd class="mt-2 text-on-sheet-muted">Choose a main currency from 15, including the euro, pound, dollar and złoty. For an entry paid abroad, Burnly fetches the exchange rate or you type it in.</dd>
+            </div>
+            <div>
+              <dt class="flex items-center gap-3 text-xl font-black"><svg class="icon text-[#b07a00]" aria-hidden="true"><use href="assets/img/icons.svg#share"/></svg>Backup and CSV</dt>
+              <dd class="mt-2 text-on-sheet-muted">Save the whole database as one file, or export a car's fill-ups to CSV for a spreadsheet. You pick where it goes from Android's share menu.</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hidden lg:block phone" style="--w: 280px">
+          <div class="phone-screen">
+            <img src="assets/img/screens/reminders-360.webp" srcset="assets/img/screens/reminders-360.webp 360w, assets/img/screens/reminders-720.webp 720w" sizes="280px" width="360" height="800" loading="lazy" decoding="async" alt="Reminders screen: inspection in 23 days, insurance in 196 days, and an oil change due at 96,170 km with 1,800 km left.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Privacy ============ -->
+    <section id="privacy" class="bg-asphalt" aria-labelledby="privacy-title">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8 py-24 sm:py-32">
+        <div class="max-w-2xl">
+          <h2 id="privacy-title" class="title">Your logbook stays on your phone.</h2>
+          <p class="lede mt-4">There is no Burnly server and no account to create.</p>
+        </div>
+        <div class="mt-12 grid gap-8 md:grid-cols-3 md:gap-6">
+          <div class="rounded-[var(--radius-card)] bg-panel p-7">
+            <svg class="icon text-amber w-7 h-7" aria-hidden="true"><use href="assets/img/icons.svg#lock"/></svg>
+            <h3 class="mt-4 text-xl font-black">Stored on the device</h3>
+            <p class="mt-2 text-muted">Vehicles, fill-ups, costs, reminders and settings are kept in a database inside the app.</p>
+          </div>
+          <div class="rounded-[var(--radius-card)] bg-panel p-7">
+            <svg class="icon text-amber w-7 h-7" aria-hidden="true"><use href="assets/img/icons.svg#person-off"/></svg>
+            <h3 class="mt-4 text-xl font-black">Nothing to sign up for</h3>
+            <p class="mt-2 text-muted">Open the app and start logging. No email, no login, no profile.</p>
+          </div>
+          <div class="rounded-[var(--radius-card)] bg-panel p-7">
+            <svg class="icon text-amber w-7 h-7" aria-hidden="true"><use href="assets/img/icons.svg#currency"/></svg>
+            <h3 class="mt-4 text-xl font-black">One thing goes online</h3>
+            <p class="mt-2 text-muted">When you log an entry in another currency, the app asks a public service for the exchange rate. Only the two currency codes are sent.</p>
+          </div>
+        </div>
+        <p class="mt-10"><a class="link font-extrabold text-lg" href="privacy/">Read the privacy policy</a></p>
+      </div>
+    </section>
+
+    <!-- ============ Reviews ============ -->
+    <section id="reviews" class="border-t border-panel" aria-labelledby="reviews-title">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8 py-24 sm:py-32">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <h2 id="reviews-title" class="title">Reviews</h2>
+          <p id="reviews-summary" class="text-muted font-bold" hidden></p>
+        </div>
+
+        <ul id="reviews-list" class="mt-10 grid gap-6 md:grid-cols-2" hidden></ul>
+
+        <!-- Empty state, shown until data/reviews.json has entries. -->
+        <div id="reviews-empty" class="mt-10 rounded-[var(--radius-card)] border-2 border-dashed border-panel-2 p-8 sm:p-12 max-w-3xl">
+          <svg class="icon text-amber w-8 h-8" aria-hidden="true"><use href="assets/img/icons.svg#star"/></svg>
+          <h3 class="mt-4 text-2xl font-black">No reviews yet</h3>
+          <p class="mt-2 text-muted max-w-[52ch]">Burnly is new. If you have used it, a rating on Google Play tells other drivers whether it is worth installing.</p>
+          <a data-play class="btn btn-light mt-6" aria-disabled="true">
+            <span data-play-label data-published="Rate Burnly on Google Play" data-unpublished="Ratings open when the app is on Google Play">Ratings open when the app is on Google Play</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="border-t border-panel" aria-labelledby="faq-title">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8 py-24 sm:py-32 grid gap-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
+        <h2 id="faq-title" class="title">Questions</h2>
+        <div class="faq border-t border-panel-2">
+          <details>
+            <summary>Do I need an account?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>No. Burnly has no accounts and no sign-in. Install it, add your car and start logging.</p></div>
+          </details>
+          <details>
+            <summary>Where is my data stored?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>In a database inside the app on your phone. It is not sent to us or to anyone else. If you turn on Android's own device backup, Android may include app data in the backup to your Google account; that is a setting of your phone, not of Burnly. Details are in the <a href="privacy/">privacy policy</a>.</p></div>
+          </details>
+          <details>
+            <summary>Does Burnly need an internet connection?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>Only to fetch an exchange rate, when you log something paid in a currency other than your main one. The app sends the two currency codes (for example EUR and PLN) and nothing else. Without a connection it uses the last rate it fetched, or you type the rate yourself.</p></div>
+          </details>
+          <details>
+            <summary>How is fuel consumption calculated?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>From the fuel you add and the distance on the odometer between fill-ups. Filling the tank to full gives an exact result for that leg. Partial fill-ups are counted as well; if you add your tank capacity and, optionally, the tank level after filling, Burnly can estimate those legs more accurately.</p></div>
+          </details>
+          <details>
+            <summary>Can I use miles and gallons?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>Yes. Choose imperial units to see miles, US gallons and mpg. You can switch between metric and imperial in Settings whenever you like.</p></div>
+          </details>
+          <details>
+            <summary>Can I track more than one car?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>Yes. Add as many vehicles as you need; each keeps its own fill-ups, costs and reminders.</p></div>
+          </details>
+          <details>
+            <summary>How do I back up my data or move it to a new phone?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>In Settings, choose <strong>Backup (entire database)</strong> to save a .sqlite file wherever you like, for example to your cloud storage. The file is not encrypted, so keep it somewhere private. Restoring a backup from inside the app is not available yet; the file has to be copied back manually.</p></div>
+          </details>
+          <details>
+            <summary>Can I open my fill-ups in Excel?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>Yes. Settings &gt; <strong>Export fill-ups to CSV</strong> creates a file for the selected car that opens in Excel, Google Sheets or LibreOffice.</p></div>
+          </details>
+          <details>
+            <summary>How do I delete my data?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>Delete single entries in the app, or delete a vehicle to remove it together with all its fill-ups, costs and reminders. Uninstalling Burnly, or clearing its storage in Android settings, removes all of its data from the phone.</p></div>
+          </details>
+          <details>
+            <summary>Which languages does the app support?<svg class="icon" aria-hidden="true"><use href="assets/img/icons.svg#chevron"/></svg></summary>
+            <div class="answer"><p>English and Polish. You pick the language on first launch and can change it later in Settings.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Closing ============ -->
+    <section class="border-t border-panel" aria-labelledby="get-title">
+      <div class="mx-auto max-w-6xl px-5 sm:px-8 py-20 sm:py-28 flex flex-col sm:flex-row sm:items-center gap-8">
+        <img src="assets/img/app-icon-160.webp" alt="Burnly app icon" width="80" height="80" loading="lazy" class="rounded-[22px] w-20 h-20">
+        <div class="flex-1">
+          <h2 id="get-title" class="text-3xl sm:text-4xl font-black tracking-tight">Burnly for Android</h2>
+          <p class="mt-1 text-muted">Fuel log and car cost tracker.</p>
+        </div>
+        <a data-play class="btn btn-primary text-lg min-h-14 px-7" aria-disabled="true">
+          <span data-play-label data-published="Get it on Google Play" data-unpublished="Coming soon to Google Play">Coming soon to Google Play</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-panel">
+    <div class="mx-auto max-w-6xl px-5 sm:px-8 py-10 flex flex-col md:flex-row md:items-center justify-between gap-6 text-muted text-[0.95rem]">
+      <div class="flex items-center gap-2.5">
+        <img src="assets/img/flame-96.webp" alt="" width="16" height="24" class="h-6 w-auto" loading="lazy">
+        <span>© 2026 R00tSec_Company</span>
+      </div>
+      <ul class="flex flex-wrap gap-x-6 gap-y-2 font-bold">
+        <li><a class="hover:text-ink" href="privacy/">Privacy policy</a></li>
+        <li><a class="hover:text-ink" href="#faq">FAQ</a></li>
+        <li><a class="hover:text-ink" href="mailto:2.R00tSec.Company@gmail.com">2.R00tSec.Company@gmail.com</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

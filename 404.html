@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found – Burnly</title>
+  <script>
+    // GitHub Pages serves this file for any missing path, so relative links
+    // would break. Work out the site root: /REPOSITORY/ for a project site
+    // (and the local preview, which serves under /burnly/), / for a custom
+    // domain. For a user site (USERNAME.github.io repository) set root to '/'.
+    (function () {
+      var seg = location.pathname.split('/')[1];
+      var sub = /github\.io$/.test(location.hostname) || location.hostname === 'localhost';
+      var root = sub && seg ? '/' + seg + '/' : '/';
+      document.write('<base href="' + root + '">');
+    })();
+  </script>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <main class="mx-auto max-w-6xl px-5 sm:px-8 min-h-svh flex flex-col justify-center items-start gap-6">
+    <img src="assets/img/flame-96.webp" alt="" width="32" height="48" class="h-12 w-auto">
+    <h1 class="display">This page ran out of fuel.</h1>
+    <p class="lede max-w-xl">The address may be mistyped, or the page has moved.</p>
+    <div class="flex flex-wrap gap-3">
+      <a class="btn btn-primary" href="./">Go to the Burnly page</a>
+      <a class="btn btn-ghost" href="privacy/">Privacy policy</a>
+    </div>
+  </main>
+</body>
+</html>
